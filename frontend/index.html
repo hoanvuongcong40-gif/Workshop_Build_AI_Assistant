@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Groq AI Assistant
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="/frontend/style.css"
+    >
+</head>
+
+<body>
+
+    <main class="chat-container">
+
+        <header class="chat-header">
+
+            <div>
+                <h1>
+                    ✨ Groq AI Assistant
+                </h1>
+
+                <p>
+                    Tool Calling • Memory • RAG
+                </p>
+            </div>
+
+            <div class="status">
+                ● Online
+            </div>
+
+        </header>
+
+
+        <section
+            class="messages"
+            id="messages"
+        >
+
+            <div class="message assistant">
+                Xin chào 👋
+
+                Tôi là Groq AI Assistant.
+
+                Bạn có thể hỏi tôi về tài liệu PDF,
+                tính toán hoặc thời tiết.
+            </div>
+
+        </section>
+
+
+        <footer class="chat-input">
+
+            <input
+                id="messageInput"
+                type="text"
+                placeholder="Nhập câu hỏi..."
+                autocomplete="off"
+            >
+
+            <button id="sendButton">
+                Gửi
+            </button>
+
+        </footer>
+
+    </main>
+
+
+    <script
+        src="/frontend/app.js"
+    ></script>
+
+</body>
+
+</html>
